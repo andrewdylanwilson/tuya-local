@@ -3,6 +3,9 @@ products:
   - id: bd4ztozj4aied1ps
     manufacturer: Alen
     model: BreatheSmart 35i
+  - id: kajnukffs6appels
+    manufacturer: Alen
+    model: BreatheSmart 75i V2
 entities:
   - entity: fan
     translation_key: air_purifier
