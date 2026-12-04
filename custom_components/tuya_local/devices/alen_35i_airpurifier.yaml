@@ -3,6 +3,9 @@ products:
   - id: bd4ztozj4aied1ps
     manufacturer: Alen
     model: BreatheSmart 35i
+  - id: kajnukffs6appels
+    manufacturer: Alen
+    model: BreatheSmart 75i V2
 entities:
   - entity: fan
     translation_key: air_purifier
@@ -28,10 +31,10 @@ entities:
             available: four_speed
           - dps_val: "1"
             value: 20
-            available: fiev_speed
+            available: five_speed
           - dps_val: "2"
             value: 40
-            available: fiev_speed
+            available: five_speed
           - dps_val: "3"
             value: 60
             available: five_speed
